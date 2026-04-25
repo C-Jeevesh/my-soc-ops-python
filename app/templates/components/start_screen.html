@@ -1,12 +1,12 @@
 <div id="game-container">
-<div class="flex flex-col items-center justify-center min-h-full p-6 bg-gray-50">
+<div class="flex flex-col items-center justify-center min-h-full p-6 bg-transparent">
     <div class="text-center max-w-sm">
-        <h1 class="text-4xl font-bold text-gray-900 mb-2">Soc Ops</h1>
-        <p class="text-lg text-gray-600 mb-8">Social Bingo</p>
+        <h1 class="title-apple text-5xl font-bold mb-2 stagger-1">Soc Ops</h1>
+        <p class="text-lg text-gray-900 mb-8 stagger-2" style="font-weight: 700; letter-spacing: 0.08em;">APPLE BINGO</p>
 
-        <div class="bg-white rounded-lg p-6 shadow-sm border border-gray-200 mb-8">
-            <h2 class="font-semibold text-gray-800 mb-3">How to play</h2>
-            <ul class="text-left text-gray-600 text-sm space-y-2">
+        <div class="glass-panel rounded-3xl p-6 mb-8 stagger-3">
+            <h2 class="font-semibold text-gray-900 mb-3" style="font-size: 1.1rem; letter-spacing: 0.05em;">HOW TO PLAY</h2>
+            <ul class="text-left text-gray-700 text-sm space-y-2" style="font-weight: 600;">
                 <li>• Find people who match the questions</li>
                 <li>• Tap a square when you find a match</li>
                 <li>• Get 5 in a row to win!</li>
@@ -17,8 +17,8 @@
             hx-post="/start"
             hx-target="#game-container"
             hx-swap="outerHTML"
-            class="w-full bg-accent text-white font-semibold py-4 px-8 rounded-lg text-lg active:bg-accent-light transition-colors">
-            Start Game
+            class="w-full btn-apple text-white font-bold py-4 px-8 rounded-full text-lg stagger-4">
+            START GAME
         </button>
     </div>
 </div>

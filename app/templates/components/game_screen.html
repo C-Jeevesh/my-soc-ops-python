@@ -1,27 +1,28 @@
 <div id="game-container">
-<div class="flex flex-col min-h-full bg-gray-50">
+<div class="flex flex-col min-h-full bg-transparent">
     <!-- Header -->
-    <header class="flex items-center justify-between p-3 bg-white border-b border-gray-200">
+    <header class="header-apple flex items-center justify-between p-4 rounded-b-[30px]">
         <button
             hx-post="/reset"
             hx-target="#game-container"
             hx-swap="outerHTML"
-            class="text-gray-500 text-sm px-3 py-1.5 rounded active:bg-gray-100">
-            ← Back
+            class="text-gray-900 text-sm px-3 py-1.5 rounded-full transition-all font-semibold hover:bg-gray-100"
+            style="background: rgba(255,255,255,0.7);">
+            ← BACK
         </button>
-        <h1 class="font-bold text-gray-900">Soc Ops</h1>
+        <h1 class="title-apple font-semibold text-gray-900 tracking-[0.18em]">SOC OPS</h1>
         <div class="w-16"></div>
     </header>
 
     <!-- Instructions -->
-    <p class="text-center text-gray-500 text-sm py-2 px-4">
+    <p class="glass-panel text-center text-gray-700 text-sm py-3 px-4 font-semibold mx-4 mt-4">
         Tap a square when you find someone who matches it.
     </p>
 
     <!-- Bingo indicator -->
     {% if session.has_bingo %}
-    <div class="bg-amber-100 text-amber-800 text-center py-2 font-semibold text-sm">
-        🎉 BINGO! You got a line!
+    <div class="text-center py-3 font-semibold text-white mx-4 rounded-3xl" style="background: linear-gradient(90deg, #34d399 0%, #10b981 100%); box-shadow: 0 20px 40px rgba(16, 185, 129, 0.18);">
+        ✦ BINGO! YOU GOT A LINE! ✦
     </div>
     {% endif %}
 
